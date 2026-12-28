@@ -50,6 +50,6 @@
     "commit-and-tag-version": "13.6.3",
     "tape": "5.11.0",
     "webpack": "5.114.4",
-    "webpack5": "npm:webpack@5.113.0"
+    "webpack5": "npm:webpack@5.114.4"
   }
 }
